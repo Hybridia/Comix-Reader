@@ -1,0 +1,380 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Privacy Policy — Comix Reader</title>
+  <meta name="description" content="Privacy policy for Comix Reader. We do not collect, transmit, or store any personal data." />
+  <meta name="robots" content="index,follow" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght,SOFT@9..144,300..800,0..100&family=Newsreader:opsz,wght@6..72,300..700&display=swap" />
+  <style>
+    :root {
+      --paper:        #F7F2E8;
+      --paper-edge:   #EFE8DA;
+      --ink:          #1B1714;
+      --ink-soft:     #4A413A;
+      --ink-muted:    #877B6F;
+      --rule:         #D8CDB8;
+      --ember:        #B8541E;
+      --ember-soft:   #C8783E;
+      --measure:      40rem;
+    }
+
+    * { box-sizing: border-box; }
+
+    html, body {
+      margin: 0;
+      padding: 0;
+      background: var(--paper);
+      color: var(--ink);
+      font-family: "Newsreader", Georgia, "Times New Roman", serif;
+      font-size: 18px;
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+      text-rendering: optimizeLegibility;
+    }
+
+    body {
+      background-image:
+        radial-gradient(1200px 600px at 80% -10%, rgba(184,84,30,0.05), transparent 60%),
+        radial-gradient(900px 500px at -10% 110%, rgba(27,23,20,0.04), transparent 60%);
+      min-height: 100vh;
+    }
+
+    .page {
+      max-width: var(--measure);
+      margin: 0 auto;
+      padding: 5.5rem 1.75rem 8rem;
+    }
+
+    /* ----- masthead ----- */
+    .masthead {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 1.5rem;
+      padding-bottom: 1.25rem;
+      border-bottom: 1px solid var(--rule);
+      margin-bottom: 4rem;
+    }
+
+    .wordmark {
+      font-family: "Fraunces", serif;
+      font-variation-settings: "opsz" 144, "wght" 600, "SOFT" 50;
+      font-size: 1.05rem;
+      letter-spacing: 0.01em;
+      color: var(--ink);
+      text-decoration: none;
+    }
+
+    .wordmark .dot {
+      color: var(--ember);
+      margin-left: 0.05em;
+    }
+
+    .meta {
+      font-family: "Fraunces", serif;
+      font-variation-settings: "opsz" 14, "wght" 400;
+      font-size: 0.72rem;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--ink-muted);
+    }
+
+    /* ----- title ----- */
+    h1 {
+      font-family: "Fraunces", serif;
+      font-variation-settings: "opsz" 144, "wght" 360, "SOFT" 70;
+      font-size: clamp(2.6rem, 6vw, 4.25rem);
+      line-height: 1.02;
+      letter-spacing: -0.02em;
+      margin: 0 0 1.25rem;
+      color: var(--ink);
+    }
+
+    h1 em {
+      font-style: italic;
+      font-variation-settings: "opsz" 144, "wght" 360, "SOFT" 100;
+      color: var(--ember);
+    }
+
+    .lede {
+      font-family: "Newsreader", serif;
+      font-size: 1.18rem;
+      line-height: 1.55;
+      color: var(--ink-soft);
+      max-width: 34rem;
+      margin: 0 0 0.75rem;
+      font-style: italic;
+    }
+
+    .effective {
+      font-family: "Fraunces", serif;
+      font-variation-settings: "opsz" 14, "wght" 500;
+      font-size: 0.72rem;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--ink-muted);
+      margin: 2.5rem 0 0;
+    }
+
+    /* ----- ornament ----- */
+    .ornament {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.85rem;
+      margin: 4rem auto 3.25rem;
+      color: var(--ember-soft);
+    }
+
+    .ornament::before,
+    .ornament::after {
+      content: "";
+      width: 3.5rem;
+      height: 1px;
+      background: var(--rule);
+    }
+
+    .ornament svg {
+      width: 18px;
+      height: 18px;
+      opacity: 0.85;
+    }
+
+    /* ----- sections ----- */
+    section {
+      margin-bottom: 3rem;
+    }
+
+    h2 {
+      font-family: "Fraunces", serif;
+      font-variation-settings: "opsz" 36, "wght" 500, "SOFT" 40;
+      font-size: 1.55rem;
+      line-height: 1.2;
+      letter-spacing: -0.01em;
+      margin: 0 0 1rem;
+      color: var(--ink);
+    }
+
+    .section-num {
+      font-family: "Fraunces", serif;
+      font-variation-settings: "opsz" 14, "wght" 500;
+      font-size: 0.7rem;
+      letter-spacing: 0.22em;
+      text-transform: uppercase;
+      color: var(--ember);
+      margin-bottom: 0.4rem;
+    }
+
+    p {
+      margin: 0 0 1.1rem;
+      color: var(--ink-soft);
+    }
+
+    p strong {
+      color: var(--ink);
+      font-weight: 600;
+    }
+
+    ul {
+      margin: 0 0 1.1rem;
+      padding-left: 1.25rem;
+      color: var(--ink-soft);
+    }
+
+    li {
+      margin-bottom: 0.35rem;
+    }
+
+    li::marker {
+      color: var(--ember-soft);
+    }
+
+    a {
+      color: var(--ember);
+      text-decoration: none;
+      border-bottom: 1px solid rgba(184,84,30,0.35);
+      transition: border-color 160ms ease, color 160ms ease;
+    }
+
+    a:hover {
+      color: var(--ink);
+      border-bottom-color: var(--ink);
+    }
+
+    /* ----- pull quote / no-data callout ----- */
+    .pull {
+      margin: 1.5rem 0 2rem;
+      padding: 1.5rem 1.75rem;
+      border-left: 2px solid var(--ember);
+      background: linear-gradient(180deg, rgba(184,84,30,0.04), rgba(184,84,30,0));
+      font-family: "Fraunces", serif;
+      font-variation-settings: "opsz" 36, "wght" 380, "SOFT" 60;
+      font-size: 1.35rem;
+      line-height: 1.35;
+      color: var(--ink);
+      letter-spacing: -0.005em;
+    }
+
+    /* ----- footer ----- */
+    footer {
+      margin-top: 5rem;
+      padding-top: 2rem;
+      border-top: 1px solid var(--rule);
+      font-family: "Fraunces", serif;
+      font-variation-settings: "opsz" 14, "wght" 400;
+      font-size: 0.78rem;
+      letter-spacing: 0.04em;
+      color: var(--ink-muted);
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 1rem;
+      flex-wrap: wrap;
+    }
+
+    footer a {
+      color: var(--ink-muted);
+      border-bottom-color: var(--rule);
+    }
+
+    footer a:hover {
+      color: var(--ink);
+    }
+
+    @media (max-width: 540px) {
+      .page { padding: 3.5rem 1.25rem 5rem; }
+      .masthead { margin-bottom: 2.5rem; }
+      .ornament { margin: 3rem auto 2.5rem; }
+      .ornament::before, .ornament::after { width: 2rem; }
+      h2 { font-size: 1.35rem; }
+      .pull { font-size: 1.15rem; padding: 1.25rem 1.4rem; }
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --paper:      #1A1612;
+        --paper-edge: #15110E;
+        --ink:        #F2EADD;
+        --ink-soft:   #C9BFB1;
+        --ink-muted:  #87796A;
+        --rule:       #3A322A;
+        --ember:      #E89261;
+        --ember-soft: #B86F3C;
+      }
+      body {
+        background-image:
+          radial-gradient(1200px 600px at 80% -10%, rgba(232,146,97,0.08), transparent 60%),
+          radial-gradient(900px 500px at -10% 110%, rgba(255,255,255,0.02), transparent 60%);
+      }
+      .pull {
+        background: linear-gradient(180deg, rgba(232,146,97,0.06), rgba(232,146,97,0));
+      }
+    }
+  </style>
+</head>
+<body>
+  <main class="page">
+
+    <header class="masthead">
+      <a href="/" class="wordmark">Comix Reader<span class="dot">.</span></a>
+      <span class="meta">Privacy Policy</span>
+    </header>
+
+    <h1>A short, <em>honest</em> privacy policy.</h1>
+    <p class="lede">Comix Reader is a viewer for files you already own. It collects nothing, transmits nothing, and shares nothing with anyone — including us.</p>
+    <p class="effective">Effective May 6, 2026 · Version 1.0</p>
+
+    <div class="ornament" aria-hidden="true">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.25">
+        <rect x="9" y="6" width="6" height="9" rx="0.5" />
+        <line x1="12" y1="3" x2="12" y2="6" />
+        <line x1="9" y1="15" x2="15" y2="15" />
+        <line x1="10" y1="15" x2="9.5" y2="18" />
+        <line x1="14" y1="15" x2="14.5" y2="18" />
+        <circle cx="12" cy="10.5" r="1.25" fill="currentColor" stroke="none" />
+      </svg>
+    </div>
+
+    <section>
+      <div class="section-num">§ 01</div>
+      <h2>The summary</h2>
+      <div class="pull">We do not collect, transmit, or store any personal data. There are no accounts, no analytics, no advertising, and no third-party SDKs.</div>
+      <p>Comix Reader is an offline-first reader for CBZ comic and manga files that you provide yourself. Everything the app does happens on your device, with your files, and stays there.</p>
+    </section>
+
+    <section>
+      <div class="section-num">§ 02</div>
+      <h2>What stays on your device</h2>
+      <p>The app stores a small amount of information locally so it can remember where you left off:</p>
+      <ul>
+        <li>Your reading progress (current chapter, page, and scroll position)</li>
+        <li>Favorites and completed-series flags</li>
+        <li>The list of series in your private "Hidden" section, if you use that feature</li>
+        <li>The hashed passcode used to unlock the Hidden section (stored using PBKDF2-SHA256 — the original passcode is never stored)</li>
+      </ul>
+      <p>This data lives in a single file called <strong>.reader_state.json</strong> alongside your library. It is never sent to any server we operate. We do not operate any servers.</p>
+    </section>
+
+    <section>
+      <div class="section-num">§ 03</div>
+      <h2>iCloud Drive and synced folders</h2>
+      <p>If you keep your library in iCloud Drive (or Dropbox, Google Drive, or any other folder-syncing service), your library and the <strong>.reader_state.json</strong> file are synced by that service under <em>your</em> account. Comix Reader does not access, read, or interact with those services directly — it simply reads the files in the folder you point it at, the same way any document app does.</p>
+      <p>Your relationship with those providers is governed by their own privacy policies, not this one.</p>
+    </section>
+
+    <section>
+      <div class="section-num">§ 04</div>
+      <h2>Optional self-hosted server</h2>
+      <p>Comix Reader includes an optional feature that lets you connect to a library server you run yourself (using the open-source <code>serve.py</code> companion). If you choose to use this:</p>
+      <ul>
+        <li>The app only contacts URLs you have manually entered in Settings → Servers.</li>
+        <li>No server URL is contacted by default. The list is empty until you add one.</li>
+        <li>We do not operate, host, or have any visibility into these servers. They are yours.</li>
+      </ul>
+    </section>
+
+    <section>
+      <div class="section-num">§ 05</div>
+      <h2>What we do not do</h2>
+      <ul>
+        <li>We do not collect personal information of any kind.</li>
+        <li>We do not use analytics, telemetry, crash reporting services, or A/B testing tools.</li>
+        <li>We do not show advertisements.</li>
+        <li>We do not include third-party SDKs that collect data.</li>
+        <li>We do not require, offer, or support user accounts.</li>
+        <li>We do not access your contacts, location, microphone, camera, photo library, or health data.</li>
+        <li>We do not track you across apps or websites.</li>
+      </ul>
+    </section>
+
+    <section>
+      <div class="section-num">§ 06</div>
+      <h2>Children's privacy</h2>
+      <p>Because Comix Reader collects no data from anyone, it collects no data from children either. The app is not directed at children, and the content it displays is supplied entirely by the user.</p>
+    </section>
+
+    <section>
+      <div class="section-num">§ 07</div>
+      <h2>Changes to this policy</h2>
+      <p>If this policy ever changes, the updated version will be posted at this URL with a new effective date. Because the app does not contact us, you may also wish to check this page when you update the app.</p>
+    </section>
+
+    <section>
+      <div class="section-num">§ 08</div>
+      <h2>Contact</h2>
+      <p>Questions about this policy can be sent to <a href="mailto:tha_ultima@hotmail.com">tha_ultima@hotmail.com</a>.</p>
+    </section>
+
+    <footer>
+      <span>© 2026 Comix Reader</span>
+      <span>Last updated May 6, 2026</span>
+    </footer>
+
+  </main>
+</body>
+</html>
